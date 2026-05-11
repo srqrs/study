@@ -1,4 +1,5 @@
-# Git ½Ì³Ì
+# Git ï¿½Ì³ï¿½
 
 -feature-A
 -fix-B form null file
+-feature-C
